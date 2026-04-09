@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="r3LedK6RxV49wXIsO-74">
-    <mxGraphModel dx="1358" dy="2082" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1200" math="0" shadow="0">
+    <mxGraphModel dx="1063" dy="1890" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1920" pageHeight="1200" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -648,8 +648,8 @@
         <mxCell id="kM81kyNrX4lhTeUzMcVi-166" edge="1" parent="1" source="kM81kyNrX4lhTeUzMcVi-164" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;endArrow=none;endFill=0;dashed=1;dashPattern=1 4;" target="kM81kyNrX4lhTeUzMcVi-26">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kM81kyNrX4lhTeUzMcVi-164" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=4;" value="&lt;div&gt;select * from acp_ods.person&lt;/div&gt;&lt;div&gt;where upper(LAST_NM) = &#39;XYZ&#39;&lt;/div&gt;&lt;div&gt;and upper(FIRST_NM) = &#39;XYZ&#39;;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="70" width="200" x="975" y="315" as="geometry" />
+        <mxCell id="kM81kyNrX4lhTeUzMcVi-164" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=11;" value="&lt;div&gt;select * from acp_ods.person&lt;/div&gt;&lt;div&gt;where upper(LAST_NM) = &#39;XYZ&#39;&lt;/div&gt;&lt;div&gt;and upper(FIRST_NM) = &#39;XYZ&#39;;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="195" x="980" y="315" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
